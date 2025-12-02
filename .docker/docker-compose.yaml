@@ -1,0 +1,13 @@
+version: "3.6"
+
+services:
+  postgres_task_db:
+    container_name: postgres_task_db
+    image: postgres:15.1-alpine
+    restart: always
+    ports:
+      - "5431:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=postgres-task-service
